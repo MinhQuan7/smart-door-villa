@@ -1,0 +1,13 @@
+// Copy this file to src/secrect.h and fill in real credentials.
+// Do not commit src/secrect.h.
+
+// 1) Wi-Fi
+const char wifissid[] = "YOUR_WIFI_SSID";
+const char wifipass[] = "YOUR_WIFI_PASSWORD";
+
+// 2) DTG IoT Hub
+const char projectid[] = "12345";
+const char gwalias[]   = "gw01";
+const char mqttuser[]  = "YOUR_20_CHAR_GATEWAY_TOKEN";
+const char mqttpass[]  = "YOUR_20_CHAR_GATEWAY_TOKEN";
+const char clientid[]  = "gw-YOUR_GATEWAY_UUID";
